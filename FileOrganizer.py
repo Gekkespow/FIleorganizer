@@ -26,7 +26,7 @@ file_types = {
     "Other": []
 }
 
-print("📂 File Organizer is running...")
+print("File Organizer is running...")
 
 for file in os.listdir(path):
     file_path = os.path.join(path, file)
@@ -50,4 +50,4 @@ for file in os.listdir(path):
             shutil.move(file_path, os.path.join(other_folder, file))
             print(f"Moved {file} to Others")
 
-print("✅ All files organized successfully!")
+print("All files organized successfully!")
