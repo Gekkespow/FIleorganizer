@@ -5,12 +5,25 @@ import shutil
 path = r"C:\Users\hicha\Desktop"
 
 file_types = {
-    "images": [".jpg", "jpeg", ".png", ".gif", ".bmp"],
-    "documents": [".pdf", ".docx", ".txt", ".xlsx", ".pptx"],
-    "videos": [".mp4", ".mov", ".avi", ".mkv"],
-    "music": [".mp3", ".wav", ".aac", ".flac"],
-    "archives": [".zip", ".rar", ".tar", ".gz"],
-    'scripts': [".py", ".js", ".sh", ".html", ".css"]
+    "Images": [".jpg", ".jpeg", ".png", ".gif", ".bmp", ".svg", ".heic", ".webp"],
+    "Videos": [".mp4", ".mov", ".avi", ".mkv", ".flv", ".wmv", ".webm"],
+    "Audio": [".mp3", ".wav", ".aac", ".flac", ".ogg", ".m4a"],
+    "Documents": [".pdf", ".doc", ".docx", ".txt", ".rtf", ".odt", ".tex"],
+    "Spreadsheets": [".xls", ".xlsx", ".csv", ".ods"],
+    "Presentations": [".ppt", ".pptx", ".key"],
+    "Design_Files": [".psd", ".ai", ".xd", ".fig", ".sketch"],
+    "Code": [".py", ".js", ".html", ".css", ".jsx", ".tsx", ".java", ".c", ".cpp", ".cs",
+        ".php", ".rb", ".swift", ".go", ".sql", ".json", ".xml", ".yml", ".yaml"],
+    "Scripts": [".sh", ".bat", ".ps1"],
+    "Archives": [".zip", ".rar", ".7z", ".tar", ".gz", ".bz2"],
+    "Applications": [".exe", ".msi"],
+    "Game_Shortcuts": [".lnk", ".url"],
+    "Game_Files": [".sav", ".pak", ".mod", ".rom", ".iso", ".bin"],
+    "3D_Models": [".obj", ".fbx", ".stl", ".blend", ".dae", ".3ds"],
+    "System": [".ini", ".cfg", ".log", ".tmp", ".dll", ".sys"],
+    "Installers": [".msix", ".msixbundle", ".deb", ".pkg", ".dmg"],
+    "Disk_Images": [".iso", ".vdi", ".vmdk", ".img"],
+    "Other": []
 }
 
 print("📂 File Organizer is running...")
